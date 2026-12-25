@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.BrotherStudioPro" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/ui_accent_start</item>
+        <item name="colorSecondary">@color/ui_accent_end</item>
+        <item name="android:colorBackground">@color/ui_bg</item>
+        <item name="android:statusBarColor">@color/ui_surface</item>
+        <item name="android:navigationBarColor">@color/ui_surface</item>
+    </style>
+</resources>
