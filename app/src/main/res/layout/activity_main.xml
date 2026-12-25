@@ -1,13 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res/auto"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@color/ui_bg"
     android:layoutDirection="rtl"
     android:orientation="vertical">
 
-    <!-- Top Brand Bar -->
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
@@ -49,7 +48,6 @@
                 android:textStyle="bold" />
         </LinearLayout>
 
-        <!-- Segmented Mode Switch (Scan / Print) -->
         <LinearLayout
             android:layout_width="wrap_content"
             android:layout_height="36dp"
@@ -85,7 +83,6 @@
         </LinearLayout>
     </LinearLayout>
 
-    <!-- Scrollable Studio Body -->
     <ScrollView
         android:layout_width="match_parent"
         android:layout_height="0dp"
@@ -98,7 +95,6 @@
             android:orientation="vertical"
             android:padding="14dp">
 
-            <!-- Document Preview Card -->
             <com.google.android.material.card.MaterialCardView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -188,7 +184,6 @@
                 </LinearLayout>
             </com.google.android.material.card.MaterialCardView>
 
-            <!-- Printer & IP Settings Card -->
             <com.google.android.material.card.MaterialCardView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -257,7 +252,6 @@
                             app:cornerRadius="10dp" />
                     </LinearLayout>
 
-                    <!-- Scan Methods -->
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
@@ -314,7 +308,6 @@
                             android:textSize="12sp" />
                     </RadioGroup>
 
-                    <!-- Scan Source -->
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
@@ -370,7 +363,6 @@
                             android:textSize="12sp" />
                     </RadioGroup>
 
-                    <!-- Copies Row -->
                     <LinearLayout
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
@@ -423,7 +415,6 @@
                             android:text="+" />
                     </LinearLayout>
 
-                    <!-- Color & Print Protocol -->
                     <LinearLayout
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
@@ -447,7 +438,6 @@
                             android:background="@color/ui_surface_soft" />
                     </LinearLayout>
 
-                    <!-- Primary Action Buttons -->
                     <LinearLayout
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
@@ -478,7 +468,6 @@
                 </LinearLayout>
             </com.google.android.material.card.MaterialCardView>
 
-            <!-- Quick Utility Strip (FTP Server / WSD Probe / Log) -->
             <com.google.android.material.card.MaterialCardView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -544,7 +533,6 @@
         </LinearLayout>
     </ScrollView>
 
-    <!-- Bottom Navigation -->
     <com.google.android.material.bottomnavigation.BottomNavigationView
         android:id="@+id/bottomNav"
         android:layout_width="match_parent"
